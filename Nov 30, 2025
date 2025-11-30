@@ -1,0 +1,26 @@
+<div></div>
+<style>
+  body{
+    background:#E38F66;
+    background-image:
+      linear-gradient(#F7F3D7),
+      linear-gradient(#F7F3D7),
+      linear-gradient(#F7F3D7);
+    background-repeat:no-repeat;
+    background-size: 
+      60px 70px,
+      140px 140px,
+      60px 70px;
+    background-position:0 center,130px ,right;
+  }
+  div {
+    width: 70px;
+    height: 70px;
+    background: #F7F3D7;
+    transform:rotate(45deg);
+    position:absolute;
+    top:114px;
+    left:60px;
+    box-shadow:149px  -149px #F7F3D7
+  }
+</style>
